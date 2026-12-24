@@ -10,7 +10,7 @@ TC_002: Reject an empty title
 user opens the task creation form
 When the user submits an empty title
 Then a validation error should appear
-And no task should be created.
+And no task should be created...
 
 TC_003: Reject whitespace-only titles
 user opens the task creation form
